@@ -1,0 +1,26 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "华夏手册 - 传统文化百科" },
+    { "name": "EntryAbility_desc", "value": "一本装在口袋里的华夏文化百科" },
+    { "name": "EntryAbility_label", "value": "华夏手册" },
+    { "name": "tab_home", "value": "发现" },
+    { "name": "tab_encyclopedia", "value": "百科" },
+    { "name": "tab_search", "value": "搜索" },
+    { "name": "tab_profile", "value": "我的" },
+    { "name": "daily_card_title", "value": "每日一卡" },
+    { "name": "solar_term_today", "value": "今日节气" },
+    { "name": "explore_categories", "value": "探索板块" },
+    { "name": "search_hint", "value": "搜索诗词、节气、习俗…" },
+    { "name": "favorites", "value": "收藏夹" },
+    { "name": "browse_history", "value": "浏览历史" },
+    { "name": "settings", "value": "设置" },
+    { "name": "dark_mode", "value": "暗黑模式" },
+    { "name": "about", "value": "关于" },
+    { "name": "app_name", "value": "华夏手册" },
+    { "name": "app_version", "value": "V1.0" },
+    { "name": "no_data", "value": "暂无数据" },
+    { "name": "copied", "value": "已复制到剪贴板" },
+    { "name": "favorited", "value": "已收藏" },
+    { "name": "unfavorited", "value": "已取消收藏" }
+  ]
+}

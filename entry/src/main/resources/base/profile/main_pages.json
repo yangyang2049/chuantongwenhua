@@ -1,0 +1,17 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/Encyclopedia",
+    "pages/CategoryList",
+    "pages/Detail",
+    "pages/PoetryDetail",
+    "pages/SolarTermDetail",
+    "pages/ColorPalette",
+    "pages/Search",
+    "pages/Profile",
+    "pages/Settings",
+    "pages/Favorites",
+    "pages/BrowseHistory",
+    "pages/About"
+  ]
+}

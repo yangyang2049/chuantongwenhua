@@ -1,0 +1,24 @@
+{
+  "color": [
+    { "name": "start_window_background", "value": "#F5F0E8" },
+    { "name": "primary", "value": "#2C2C2C" },
+    { "name": "background", "value": "#F5F0E8" },
+    { "name": "surface", "value": "#FFFFFF" },
+    { "name": "accent", "value": "#C04851" },
+    { "name": "accent_blue", "value": "#2E5C8A" },
+    { "name": "text_primary", "value": "#2C2C2C" },
+    { "name": "text_secondary", "value": "#666666" },
+    { "name": "text_tertiary", "value": "#999999" },
+    { "name": "divider", "value": "#E8E0D0" },
+    { "name": "search_bg", "value": "#EDE8DC" },
+    { "name": "tab_active", "value": "#C04851" },
+    { "name": "tab_inactive", "value": "#999999" },
+    { "name": "tag_bg", "value": "#F0D4D6" },
+    { "name": "toast_bg", "value": "#000000B3" },
+    { "name": "wheel_ring", "value": "#E8E0D0" },
+    { "name": "wheel_dot_active", "value": "#C04851" },
+    { "name": "wheel_dot_inactive", "value": "#999999" },
+    { "name": "wheel_text_active", "value": "#C04851" },
+    { "name": "wheel_text_inactive", "value": "#666666" }
+  ]
+}
